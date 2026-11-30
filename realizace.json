@@ -1,5 +1,6 @@
 {
     "dum": {
+        "category": "dum",
         "tag": "BRNO · BOHUNICE",
         "title": "Kompletní silnoproud & Loxone v novostavbě",
         "desc": "Realizace kompletních rozvodů, zapojení velkého rozvaděče a instalace systému chytré domácnosti.",
@@ -12,6 +13,7 @@
         ]
     },
     "hala": {
+        "category": "hala",
         "tag": "KUŘIM · ZÁVODNÍ",
         "title": "Výrobní hala & průmyslové LED osvětlení",
         "desc": "Montáž kabelových žlabů, silových přívodů 400V a komplexní výchozí revize objektu.",
@@ -23,7 +25,20 @@
         ]
     },
     "bytovka": {
+        "category": "dum",
         "tag": "TIŠNOV · NÁDRAŽNÍ",
+        "title": "Rekonstrukce stoupaček a elektroměrových rozvaděčů",
+        "desc": "Kompletní výměna starých hliníkových stoupaček a instalace nových ER pro 18 bytových jednotek.",
+        "price": "cca 350 000 Kč",
+        "fotos": [
+            { "src": "images/tisnov_stoupacky/stara_cast.jpg", "caption": "Demontáž původních bakelitových jističů v suterénu" },
+            { "src": "images/tisnov_stoupacky/nove_er.jpg", "caption": "Osazení nových skříní elektroměrových rozvaděčů (ER)" },
+            { "src": "images/tisnov_stoupacky/predani.jpg", "caption": "Uvedení do provozu a předání společenství vlastníků" }
+        ]
+    },
+    "blazovice": {
+        "category": "bytovka",
+        "tag": "Blažovice· NÁDRAŽNÍ",
         "title": "Rekonstrukce stoupaček a elektroměrových rozvaděčů",
         "desc": "Kompletní výměna starých hliníkových stoupaček a instalace nových ER pro 18 bytových jednotek.",
         "price": "cca 350 000 Kč",
