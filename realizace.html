@@ -105,14 +105,12 @@
                     <a href="kontakt.html" class="bg-elmont-volt text-elmont-base font-heading font-bold text-sm px-5 py-2.5 rounded-xl shadow-neon hover:brightness-105 transition-all">Poptávka</a>
                 </div>
 
-                <!-- Mobilní hamburger tlačítko -->
                 <button id="mobile-menu-button" type="button" class="lg:hidden p-2.5 rounded-xl bg-elmont-surface border border-slate-700 text-slate-300 hover:text-elmont-volt focus:outline-none">
                     <i class="fa-solid fa-bars text-lg"></i>
                 </button>
             </div>
         </div>
 
-        <!-- Mobilní rozbalovací menu -->
         <div id="mobile-menu" class="hidden lg:hidden bg-elmont-surface/95 backdrop-blur-xl border-t border-slate-800 px-4 pt-4 pb-6 space-y-3">
             <nav class="flex flex-col space-y-1.5">
                 <a href="index.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Domů</a>
@@ -122,20 +120,12 @@
                 <a href="o-nas.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">O nás</a>
                 <a href="kontakt.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Kontakt</a>
             </nav>
-            <div class="pt-3 border-t border-slate-800 flex flex-col gap-3">
-                <a href="tel:+420987654123" class="flex items-center justify-center gap-2 font-mono text-xs font-bold text-elmont-volt bg-elmont-base border border-slate-700 px-4 py-3 rounded-xl">
-                    <i class="fa-solid fa-phone"></i>
-                    <span>+420 987 654 123</span>
-                </a>
-                <a href="kontakt.html" class="text-center bg-elmont-volt text-elmont-base font-heading font-bold text-sm px-5 py-3 rounded-xl shadow-neon">Poptávka</a>
-            </div>
         </div>
     </header>
 
     <!-- OBSAH STRÁNKY REALIZACE -->
     <main class="max-w-6xl mx-auto px-4 py-12 flex-grow space-y-12 w-full">
         
-        <!-- Úvodní sekce -->
         <section class="max-w-3xl space-y-4">
             <div class="inline-flex items-center gap-2 font-mono text-xs font-bold px-3 py-1.5 rounded-lg bg-elmont-volt/10 text-elmont-volt border border-elmont-volt/30">
                 <i class="fa-solid fa-folder-open"></i> PORTFOLIO DOKONČENÝCH PRACÍ
@@ -144,85 +134,103 @@
                 Vybrané <span class="text-elmont-volt">realizace</span> a projekty.
             </h1>
             <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
-                Podívejte se na ukázky našich dokončených elektroinstalací, rozvaděčů a chytrých domácností v Brně a Jihomoravském kraji.
+                Kliknutím na libovolnou zakázku otevřete kompletní fotogalerii a detaily z průběhu prací.
             </p>
         </section>
 
-        <!-- Grid realizací -->
+        <!-- Grid karet zakázek -->
         <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
             
-            <!-- Projekt 1 -->
-            <div class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt/50 rounded-2xl p-6 flex flex-col justify-between space-y-4 transition-all">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between">
-                        <span class="font-mono text-xs text-elmont-volt bg-elmont-base px-2.5 py-1 rounded-lg border border-slate-800">RODINNÝ DŮM · BRNO</span>
-                        <i class="fa-solid fa-house text-slate-500"></i>
-                    </div>
-                    <h2 class="font-heading text-xl font-bold text-white">Kompletní silnoproud &amp; Loxone</h2>
-                    <p class="text-sm text-slate-300 leading-relaxed">
-                        Kabeláž novostavby 5+kk, hlavní rozvaděč 144 modulů, chytré ovládání žaluzií, vytápění a příprava pro fotovoltaickou elektrárnu.
-                    </p>
+            <!-- Karta 1: Rodinný dům -->
+            <div onclick="openModal('dum')" class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all hover:scale-[1.02] group">
+                <div class="h-52 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center p-4">
+                    <img src="images/dum/rozvadec.jpg" alt="Rodinný dům Brno" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='images/elmont/elmont_logo.png'; this.className='w-full h-full object-contain p-8';">
+                    <span class="absolute top-3 left-3 font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-elmont-base/90 text-elmont-volt border border-slate-700">
+                        RODINNÝ DŮM · BRNO
+                    </span>
                 </div>
-                <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-400">
-                    <span>Záruka: 60 měsíců</span>
-                    <span class="text-elmont-volt">Hotovo</span>
+                <div class="p-6 space-y-2">
+                    <h2 class="font-heading text-xl font-bold text-white group-hover:text-elmont-volt transition-colors">Kompletní silnoproud &amp; Loxone</h2>
+                    <p class="text-sm text-slate-300 line-clamp-2">Kabeláž novostavby 5+kk, hlavní rozvaděč 144 modulů, chytré ovládání žaluzií a vytápění.</p>
                 </div>
-            </div>
-
-            <!-- Projekt 2 -->
-            <div class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt/50 rounded-2xl p-6 flex flex-col justify-between space-y-4 transition-all">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between">
-                        <span class="font-mono text-xs text-elmont-volt bg-elmont-base px-2.5 py-1 rounded-lg border border-slate-800">PRŮMYSL · KUŘIM</span>
-                        <i class="fa-solid fa-industry text-slate-500"></i>
-                    </div>
-                    <h2 class="font-heading text-xl font-bold text-white">Výrobní hala &amp; LED osvětlení</h2>
-                    <p class="text-sm text-slate-300 leading-relaxed">
-                        Kabelové žlaby, průmyslové zásuvkové kombinace 400V/32A, hlavní jištění a kompletní výchozí revize celého objektu.
-                    </p>
-                </div>
-                <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-400">
-                    <span>Záruka: 60 měsíců</span>
-                    <span class="text-elmont-volt">Hotovo</span>
+                <div class="px-6 py-4 bg-elmont-base/50 border-t border-slate-800 flex items-center justify-between text-xs font-mono">
+                    <span class="text-slate-400">Cena: <strong class="text-white">cca 220 000 Kč</strong></span>
+                    <span class="text-elmont-volt font-bold flex items-center gap-1">Zobrazit fotky <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </div>
 
-            <!-- Projekt 3 -->
-            <div class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt/50 rounded-2xl p-6 flex flex-col justify-between space-y-4 transition-all">
-                <div class="space-y-3">
-                    <div class="flex items-center justify-between">
-                        <span class="font-mono text-xs text-elmont-volt bg-elmont-base px-2.5 py-1 rounded-lg border border-slate-800">BYTOVÝ DŮM · TIŠNOV</span>
-                        <i class="fa-solid fa-building text-slate-500"></i>
-                    </div>
-                    <h2 class="font-heading text-xl font-bold text-white">Rekonstrukce stoupaček a ER</h2>
-                    <p class="text-sm text-slate-300 leading-relaxed">
-                        Výměna hlavního domovního vedení, osazení nových elektroměrových rozvaděčů pro 18 bytových jednotek včetně revize.
-                    </p>
+            <!-- Karta 2: Průmysl -->
+            <div onclick="openModal('hala')" class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all hover:scale-[1.02] group">
+                <div class="h-52 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center p-4">
+                    <img src="images/hala/zlaby.jpg" alt="Výrobní hala Kuřim" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='images/elmont/elmont_logo.png'; this.className='w-full h-full object-contain p-8';">
+                    <span class="absolute top-3 left-3 font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-elmont-base/90 text-elmont-volt border border-slate-700">
+                        PRŮMYSL · KUŘIM
+                    </span>
                 </div>
-                <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs font-mono text-slate-400">
-                    <span>Záruka: 60 měsíců</span>
-                    <span class="text-elmont-volt">Hotovo</span>
+                <div class="p-6 space-y-2">
+                    <h2 class="font-heading text-xl font-bold text-white group-hover:text-elmont-volt transition-colors">Výrobní hala &amp; LED osvětlení</h2>
+                    <p class="text-sm text-slate-300 line-clamp-2">Kabelové žlaby, průmyslové zásuvkové kombinace 400V/32A a výchozí revize.</p>
+                </div>
+                <div class="px-6 py-4 bg-elmont-base/50 border-t border-slate-800 flex items-center justify-between text-xs font-mono">
+                    <span class="text-slate-400">Cena: <strong class="text-white">na vyžádání</strong></span>
+                    <span class="text-elmont-volt font-bold flex items-center gap-1">Zobrazit fotky <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+            </div>
+
+            <!-- Karta 3: Bytový dům -->
+            <div onclick="openModal('bytovka')" class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt rounded-2xl overflow-hidden flex flex-col justify-between cursor-pointer transition-all hover:scale-[1.02] group">
+                <div class="h-52 w-full bg-slate-800 relative overflow-hidden flex items-center justify-center p-4">
+                    <img src="images/bytovka/nove_er.jpg" alt="Bytový dům Tišnov" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.src='images/elmont/elmont_logo.png'; this.className='w-full h-full object-contain p-8';">
+                    <span class="absolute top-3 left-3 font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-elmont-base/90 text-elmont-volt border border-slate-700">
+                        BYTOVÝ DŮM · TIŠNOV
+                    </span>
+                </div>
+                <div class="p-6 space-y-2">
+                    <h2 class="font-heading text-xl font-bold text-white group-hover:text-elmont-volt transition-colors">Rekonstrukce stoupaček a ER</h2>
+                    <p class="text-sm text-slate-300 line-clamp-2">Výměna hlavního domovního vedení a osazení elektroměrových rozvaděčů pro 18 bytů.</p>
+                </div>
+                <div class="px-6 py-4 bg-elmont-base/50 border-t border-slate-800 flex items-center justify-between text-xs font-mono">
+                    <span class="text-slate-400">Cena: <strong class="text-white">cca 350 000 Kč</strong></span>
+                    <span class="text-elmont-volt font-bold flex items-center gap-1">Zobrazit fotky <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </div>
 
         </section>
-
-        <!-- CTA Banner -->
-        <section class="bg-elmont-surface border border-slate-700/80 rounded-3xl p-6 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-cyber">
-            <div class="space-y-2 text-center sm:text-left">
-                <h2 class="font-heading text-xl sm:text-2xl font-extrabold text-white">Plánujete vlastní stavbu nebo rekonstrukci?</h2>
-                <p class="text-sm text-slate-300">Rádi pomůžeme s realizací i vašemu projektu v Brně a okolí.</p>
-            </div>
-            <div class="flex gap-3 flex-shrink-0">
-                <a href="kontakt.html" class="bg-elmont-volt text-elmont-base font-heading font-extrabold text-sm px-6 py-3.5 rounded-xl shadow-neon hover:brightness-105 transition-all">
-                    Nezávazná poptávka
-                </a>
-            </div>
-        </section>
-
     </main>
 
-    <!-- FOOTER S OBRÁZKEM LOGA ZE SLOŽKY -->
+    <!-- MODÁLNÍ OKNO PRO FOTOGALERII -->
+    <div id="modal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden items-center justify-center p-4 overflow-y-auto transition-opacity duration-300">
+        <div class="bg-elmont-surface border border-slate-700 rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 space-y-6 shadow-cyber relative transform transition-transform duration-300 scale-95" id="modal-box">
+            
+            <button onclick="closeModal()" class="absolute top-5 right-5 w-10 h-10 rounded-xl bg-elmont-base border border-slate-700 text-slate-300 hover:text-elmont-volt flex items-center justify-center transition-all">
+                <i class="fa-solid fa-xmark text-lg"></i>
+            </button>
+
+            <div class="space-y-2 pr-12">
+                <span id="modal-tag" class="font-mono text-xs font-bold px-3 py-1 rounded-lg bg-elmont-volt/10 text-elmont-volt border border-elmont-volt/30"></span>
+                <h2 id="modal-title" class="font-heading text-2xl sm:text-3xl font-extrabold text-white"></h2>
+                <p id="modal-desc" class="text-slate-300 text-sm sm:text-base"></p>
+            </div>
+
+            <div class="flex flex-wrap gap-4 p-4 rounded-xl bg-elmont-base border border-slate-800 font-mono text-xs">
+                <div>Cena zakázky: <strong id="modal-price" class="text-white"></strong></div>
+                <div>Záruka: <strong class="text-elmont-volt">60 měsíců</strong></div>
+            </div>
+
+            <div class="space-y-3">
+                <h3 class="font-heading font-bold text-lg text-white">Fotogalerie z realizace</h3>
+                <div id="modal-gallery" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Sem se dynamicky načtou fotky s popisky -->
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800 flex justify-end">
+                <button onclick="closeModal()" class="bg-elmont-volt text-elmont-base font-heading font-bold px-6 py-2.5 rounded-xl text-sm">Zavřít okno</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
     <footer class="bg-elmont-base text-slate-300 border-t-2 border-elmont-volt py-8 sm:py-10 mt-auto">
         <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
             <div class="flex flex-col sm:flex-row items-center gap-3">
@@ -235,10 +243,94 @@
         </div>
     </footer>
 
+    <!-- JavaScript pro animace a otevírání detailů z vlastních složek -->
     <script>
         document.getElementById('mobile-menu-button').addEventListener('click', () => {
             document.getElementById('mobile-menu').classList.toggle('hidden');
         });
+
+        const realizaceData = {
+            dum: {
+                tag: "RODINNÝ DŮM · BRNO",
+                title: "Kompletní silnoproud & Loxone v novostavbě",
+                desc: "Realizace kompletních rozvodů, zapojení velkého rozvaděče a instalace systému chytré domácnosti.",
+                price: "cca 220 000 Kč",
+                fotos: [
+                    { src: "images/dum/rozvadec.jpg", caption: "Hlavní domovní rozvaděč 144 modulů před oživením" },
+                    { src: "images/dum/kabely.jpg", caption: "Příprava kabelových tras pro Loxone a osvětlení" },
+                    { src: "images/dum/vypinace.jpg", caption: "Finální osazení designových vypínačů v obývacím pokoji" },
+                    { src: "images/dum/wallbox.jpg", caption: "Venkovní napojení wallboxu a příprava pro FVE" }
+                ]
+            },
+            hala: {
+                tag: "PRŮMYSL · KUŘIM",
+                title: "Výrobní hala & průmyslové LED osvětlení",
+                desc: "Montáž kabelových žlabů, silových přívodů 400V a komplexní výchozí revize objektu.",
+                price: "na vyžádání dle projektu",
+                fotos: [
+                    { src: "images/hala/zlaby.jpg", caption: "Instalace ocelových kabelových žlabů pod stropem haly" },
+                    { src: "images/hala/zasuvky.jpg", caption: "Průmyslová zásuvková kombinace 400V / 32A" },
+                    { src: "images/hala/revize.jpg", caption: "Měření přechodových odporů při výchozí revizi" }
+                ]
+            },
+            bytovka: {
+                tag: "BYTOVÝ DŮM · TIŠNOV",
+                title: "Rekonstrukce stoupaček a elektroměrových rozvaděčů",
+                desc: "Kompletní výměna starých hliníkových stoupaček a instalace nových ER pro 18 bytových jednotek.",
+                price: "cca 350 000 Kč",
+                fotos: [
+                    { src: "images/bytovka/stara_cast.jpg", caption: "Demontáž původních bakelitových jističů v suterénu" },
+                    { src: "images/bytovka/nove_er.jpg", caption: "Osazení nových skříní elektroměrových rozvaděčů (ER)" },
+                    { src: "images/bytovka/predani.jpg", caption: "Uvedení do provozu a předání společenství vlastníků" }
+                ]
+            }
+        };
+
+        function openModal(id) {
+            const data = realizaceData[id];
+            if (!data) return;
+
+            document.getElementById('modal-tag').textContent = data.tag;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-desc').textContent = data.desc;
+            document.getElementById('modal-price').textContent = data.price;
+
+            const galleryContainer = document.getElementById('modal-gallery');
+            galleryContainer.innerHTML = '';
+
+            data.fotos.forEach(foto => {
+                galleryContainer.innerHTML += `
+                    <div class="bg-elmont-base border border-slate-800 rounded-xl overflow-hidden p-3 space-y-2">
+                        <div class="h-48 bg-slate-900 rounded-lg overflow-hidden flex items-center justify-center">
+                            <img src="${foto.src}" alt="${foto.caption}" class="w-full h-full object-cover" onerror="this.src='images/elmont/elmont_logo.png'; this.className='w-full h-full object-contain p-4';">
+                        </div>
+                        <p class="text-xs text-slate-300 font-medium px-1 flex items-center"><i class="fa-solid fa-camera text-elmont-volt mr-1.5 flex-shrink-0"></i><span>${foto.caption}</span></p>
+                    </div>
+                `;
+            });
+
+            const modal = document.getElementById('modal');
+            const modalBox = document.getElementById('modal-box');
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            setTimeout(() => {
+                modalBox.classList.remove('scale-95');
+                modalBox.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('modal');
+            const modalBox = document.getElementById('modal-box');
+            
+            modalBox.classList.remove('scale-100');
+            modalBox.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.remove('flex');
+                modal.classList.add('hidden');
+            }, 200);
+        }
     </script>
 </body>
 </html>
