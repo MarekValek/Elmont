@@ -1,0 +1,36 @@
+{
+    "dum": {
+        "tag": "BRNO · BOHUNICE",
+        "title": "Kompletní silnoproud & Loxone v novostavbě",
+        "desc": "Realizace kompletních rozvodů, zapojení velkého rozvaděče a instalace systému chytré domácnosti.",
+        "price": "cca 220 000 Kč",
+        "fotos": [
+            { "src": "images/brno_bohunice/rozvadec.jpg", "caption": "Hlavní domovní rozvaděč 144 modulů před oživením" },
+            { "src": "images/brno_bohunice/kabely.jpg", "caption": "Příprava kabelových tras pro Loxone a osvětlení" },
+            { "src": "images/brno_bohunice/vypinace.jpg", "caption": "Finální osazení designových vypínačů v obývacím pokoji" },
+            { "src": "images/brno_bohunice/wallbox.jpg", "caption": "Venkovní napojení wallboxu a příprava pro FVE" }
+        ]
+    },
+    "hala": {
+        "tag": "KUŘIM · ZÁVODNÍ",
+        "title": "Výrobní hala & průmyslové LED osvětlení",
+        "desc": "Montáž kabelových žlabů, silových přívodů 400V a komplexní výchozí revize objektu.",
+        "price": "na vyžádání dle projektu",
+        "fotos": [
+            { "src": "images/kurim_zavod/zlaby.jpg", "caption": "Instalace ocelových kabelových žlabů pod stropem haly" },
+            { "src": "images/kurim_zavod/zasuvky.jpg", "caption": "Průmyslová zásuvková kombinace 400V / 32A" },
+            { "src": "images/kurim_zavod/revize.jpg", "caption": "Měření přechodových odporů při výchozí revizi" }
+        ]
+    },
+    "bytovka": {
+        "tag": "TIŠNOV · NÁDRAŽNÍ",
+        "title": "Rekonstrukce stoupaček a elektroměrových rozvaděčů",
+        "desc": "Kompletní výměna starých hliníkových stoupaček a instalace nových ER pro 18 bytových jednotek.",
+        "price": "cca 350 000 Kč",
+        "fotos": [
+            { "src": "images/tisnov_stoupacky/stara_cast.jpg", "caption": "Demontáž původních bakelitových jističů v suterénu" },
+            { "src": "images/tisnov_stoupacky/nove_er.jpg", "caption": "Osazení nových skříní elektroměrových rozvaděčů (ER)" },
+            { "src": "images/tisnov_stoupacky/predani.jpg", "caption": "Uvedení do provozu a předání společenství vlastníků" }
+        ]
+    }
+}
