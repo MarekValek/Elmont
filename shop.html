@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="cs" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELMONT – E-shop &amp; Elektro materiál</title>
+    <meta name="description" content="E-shop firmy ELMONT – kabely CYKY, chytrá domácnost Loxone, rozvaděče, přepěťové ochrany a wallboxy v Brně a okolí.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="ELMONT – E-shop a elektro materiál">
+    <meta property="og:description" content="Nakupujte prověřený elektro materiál a komponenty chytré domácnosti.">
+    <meta property="og:image" content="images/elmont/elmont_logo.png">
+    <meta name="theme-color" content="#070B14">
+    
+    <link rel="icon" type="image/png" href="images/elmont/elmont.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        heading: ['"Space Grotesk"', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    },
+                    colors: {
+                        elmont: {
+                            base: '#070B14', surface: '#0E1626', cardHover: '#152238',
+                            navy: '#0A2540', blue: '#0F4C81', copper: '#63361B',
+                            lime: '#A4C639', volt: '#C5F03D', yellow: '#D4E157'
+                        }
+                    },
+                    boxShadow: { 'neon': '0 0 35px -5px rgba(197, 240, 61, 0.35)', 'cyber': '0 20px 50px rgba(0, 0, 0, 0.6)' }
+                }
+            }
+        }
+    </script>
+    <style>
+        .wire-bar-3phase {
+            background: linear-gradient(90deg, #63361B 0%, #63361B 33.3%, #A4C639 33.3%, #C5F03D 66.6%, #0F4C81 66.6%, #0A2540 100%);
+        }
+    </style>
+</head>
+<body class="bg-elmont-base text-slate-100 antialiased selection:bg-elmont-volt selection:text-elmont-base flex flex-col min-h-screen">
+
+    <!-- Skryté SVG definice vektorového loga -->
+    <svg width="0" height="0" class="hidden" aria-hidden="true">
+        <defs>
+            <g id="elmont-gear-shape">
+                <path d="M54,10 L66,10 L68,20 A39,39 0 0,1 78,24 L86,17 L95,24 L90,34 A39,39 0 0,1 96,43 L107,42 L110,53 L100,58 A39,39 0 0,1 100,66 L110,71 L107,82 L96,81 A39,39 0 0,1 90,90 L95,100 L86,107 L78,100 A39,39 0 0,1 68,104 L66,114 L54,114 L52,104 A39,39 0 0,1 42,100 L34,107 L25,100 L30,90 A39,39 0 0,1 24,81 L13,82 L10,71 L20,66 A39,39 0 0,1 20,58 L10,53 L13,42 L24,43 A39,39 0 0,1 30,34 L25,24 L34,17 L42,24 A39,39 0 0,1 52,20 Z M60,29 A33,33 0 1,0 60,95 A33,33 0 1,0 60,29 Z"/>
+                <circle cx="60" cy="62" r="26.5" fill="none" stroke="currentColor" stroke-width="4.2"/>
+            </g>
+            <clipPath id="clip-gear-left"><polygon points="0,0 78,0 41,124 0,124"/></clipPath>
+            <clipPath id="clip-gear-right-top"><polygon points="84,0 124,0 124,60 64,60"/></clipPath>
+            <clipPath id="clip-gear-right-bottom"><polygon points="64,60 124,60 124,124 47,124"/></clipPath>
+            <clipPath id="clip-lightning-bolt"><polygon points="84,6 37,65 60,65 40,118 88,57 65,57"/></clipPath>
+        </defs>
+    </svg>
+
+    <!-- 3-fázový barevný proužek -->
+    <div class="h-1.5 w-full wire-bar-3phase sticky top-0 z-50"></div>
+
+    <!-- HLAVNÍ NAVIGACE -->
+    <header class="sticky top-1.5 z-40 bg-elmont-base/90 backdrop-blur-xl border-b border-slate-800 shadow-cyber">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="index.html" class="flex items-center gap-3.5 group focus:outline-none">
+                    <div class="w-12 h-12 flex-shrink-0 relative overflow-hidden rounded-2xl bg-elmont-surface border border-slate-700 p-1.5 flex items-center justify-center">
+                        <svg viewBox="0 0 124 124" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                            <g clip-path="url(#clip-gear-left)" fill="#0A2540"><use href="#elmont-gear-shape"/></g>
+                            <g clip-path="url(#clip-gear-right-top)" fill="#63361B"><use href="#elmont-gear-shape"/></g>
+                            <g clip-path="url(#clip-gear-right-bottom)" fill="#0A2540"><use href="#elmont-gear-shape"/></g>
+                            <g clip-path="url(#clip-lightning-bolt)">
+                                <polygon points="80,2 25,70 47,70 84,12" fill="#63361B"/>
+                                <polygon points="84,4 34,120 53,120 88,12" fill="#D4E157"/>
+                                <polygon points="85,7 39,120 49,120 87,12" fill="#A4C639"/>
+                                <polygon points="88,10 47,122 100,55 72,55" fill="#0F4C81"/>
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col leading-none">
+                        <span class="font-heading font-extrabold text-2xl tracking-tight text-white">ELMONT</span>
+                        <span class="font-heading font-bold text-[9px] tracking-[0.14em] text-elmont-volt mt-0.5">ELEKTROINSTALACE &amp; MONTÁŽE</span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-1.5">
+                    <a href="index.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">Domů</a>
+                    <a href="sluzby.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">Služby</a>
+                    <a href="kalkulacka.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">Kalkulačka</a>
+                    <a href="realizace.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">Realizace</a>
+                    <a href="shop.html" class="px-4 py-2.5 rounded-xl text-sm font-bold bg-elmont-volt text-elmont-base shadow-neon">E-shop</a>
+                    <a href="o-nas.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">O nás</a>
+                    <a href="kontakt.html" class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-surface transition-all">Kontakt</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <button onclick="toggleCart()" class="relative flex items-center gap-2 font-mono text-xs font-bold text-elmont-volt bg-elmont-surface border border-slate-700 px-4 py-2.5 rounded-xl hover:border-elmont-volt transition-all">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span>Košík (<span id="cart-count">0</span>)</span>
+                    </button>
+
+                    <button id="mobile-menu-button" type="button" class="lg:hidden p-2.5 rounded-xl bg-elmont-surface border border-slate-700 text-slate-300 hover:text-elmont-volt focus:outline-none">
+                        <i class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-elmont-surface/95 backdrop-blur-xl border-t border-slate-800 px-4 pt-4 pb-6 space-y-3">
+            <nav class="flex flex-col space-y-1.5">
+                <a href="index.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Domů</a>
+                <a href="sluzby.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Služby</a>
+                <a href="kalkulacka.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Kalkulačka</a>
+                <a href="realizace.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Realizace</a>
+                <a href="shop.html" class="px-4 py-3 rounded-xl text-sm font-bold bg-elmont-volt text-elmont-base">E-shop</a>
+                <a href="o-nas.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">O nás</a>
+                <a href="kontakt.html" class="px-4 py-3 rounded-xl text-sm font-bold text-slate-300 hover:bg-elmont-base">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- OBSAH STRÁNKY E-SHOP -->
+    <main class="max-w-6xl mx-auto px-4 py-12 flex-grow space-y-10 w-full">
+        
+        <section class="max-w-3xl space-y-4">
+            <div class="inline-flex items-center gap-2 font-mono text-xs font-bold px-3 py-1.5 rounded-lg bg-elmont-volt/10 text-elmont-volt border border-elmont-volt/30">
+                <i class="fa-solid fa-store"></i> ELEKTRO MATERIÁL &amp; KOMPONENTY
+            </div>
+            <h1 class="font-heading text-3xl sm:text-5xl font-extrabold text-white leading-tight">
+                E-shop &amp; <span class="text-elmont-volt">produkty</span>
+            </h1>
+            <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+                Vyberte si kabely, prvky chytré domácnosti Loxone nebo komponenty do rozvaděčů. Zboží vám připravíme k odběru nebo rovnou odborně namontujeme.
+            </p>
+        </section>
+
+        <!-- Filtry kategorií -->
+        <div class="flex flex-wrap gap-2.5" id="filter-container">
+            <button onclick="setShopFilter('vse', this)" class="shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-volt text-elmont-base shadow-neon transition-all">
+                Všechny položky
+            </button>
+            <button onclick="setShopFilter('kabely', this)" class="shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-surface border border-slate-700 text-slate-300 hover:border-elmont-volt transition-all">
+                Kabely a vodiče
+            </button>
+            <button onclick="setShopFilter('smart', this)" class="shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-surface border border-slate-700 text-slate-300 hover:border-elmont-volt transition-all">
+                Chytrá domácnost
+            </button>
+            <button onclick="setShopFilter('rozvadece', this)" class="shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-surface border border-slate-700 text-slate-300 hover:border-elmont-volt transition-all">
+                Rozvaděče a jištění
+            </button>
+            <button onclick="setShopFilter('nabijecky', this)" class="shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-surface border border-slate-700 text-slate-300 hover:border-elmont-volt transition-all">
+                Wallboxy &amp; FVE
+            </button>
+        </div>
+
+        <!-- Grid produktů -->
+        <section id="shop-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Načte se dynamicky z shop.json -->
+        </section>
+    </main>
+
+    <!-- VYSOUVACÍ KOŠÍK / POPTÁVKA -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-md hidden justify-end transition-opacity duration-300">
+        <div class="bg-elmont-surface border-l border-slate-700 w-full max-w-md h-full p-6 flex flex-col justify-between shadow-cyber transform transition-transform duration-300 translate-x-full" id="cart-box">
+            <div class="space-y-6 overflow-y-auto flex-grow">
+                <div class="flex items-center justify-between pb-4 border-b border-slate-800">
+                    <h2 class="font-heading text-xl font-bold text-white flex items-center gap-2">
+                        <i class="fa-solid fa-cart-shopping text-elmont-volt"></i>
+                        <span>Poptávkový košík</span>
+                    </h2>
+                    <button onclick="toggleCart()" class="w-9 h-9 rounded-xl bg-elmont-base border border-slate-700 text-slate-300 hover:text-elmont-volt flex items-center justify-center">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+                <div id="cart-items" class="space-y-3">
+                    <p class="text-xs text-slate-400">Váš košík je zatím prázdný.</p>
+                </div>
+            </div>
+
+            <div class="pt-4 border-t border-slate-800 space-y-4">
+                <div class="flex justify-between items-center font-mono">
+                    <span class="text-xs text-slate-400">Orientační součet:</span>
+                    <span id="cart-total" class="text-xl font-bold text-elmont-volt">0 Kč</span>
+                </div>
+                <a href="kontakt.html" class="block text-center bg-elmont-volt text-elmont-base font-heading font-extrabold py-3.5 rounded-xl text-sm shadow-neon hover:brightness-105 transition-all">
+                    Objednat / Poptat montáž
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-elmont-base text-slate-300 border-t-2 border-elmont-volt py-8 sm:py-10 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <div class="flex flex-col sm:flex-row items-center gap-3">
+                <div class="w-16 h-12 flex-shrink-0 flex items-center justify-center">
+                    <img src="images/elmont/elmont_logo.png" alt="ELMONT Logo" class="w-full h-full object-contain">
+                </div>
+                <span class="text-xs text-slate-500">&copy; 2026 ELMONT – Elektroinstalace &amp; Montáže s.r.o. Všechna práva vyhrazena.</span>
+            </div>
+            <div class="font-mono text-elmont-volt text-xs">L1 / PE / N · 50 Hz</div>
+        </div>
+    </footer>
+
+    <!-- JavaScript pro e-shop -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        let shopData = {};
+        let currentShopFilter = 'vse';
+        let cart = [];
+
+        const categoryLabels = {
+            kabely: "KABELY A VODIČE",
+            smart: "CHYTRÁ DOMÁCNOST",
+            rozvadece: "ROZVADĚČE & JIŠTĚNÍ",
+            nabijecky: "WALLBOXY & FVE"
+        };
+
+        // Načtení shop.json
+        fetch('shop.json')
+            .then(res => res.json())
+            .then(data => {
+                shopData = data;
+                renderShopGrid();
+            })
+            .catch(err => console.error('Chyba při načítání shop.json:', err));
+
+        function setShopFilter(category, btn) {
+            currentShopFilter = category;
+            document.querySelectorAll('.shop-filter-btn').forEach(b => {
+                b.className = "shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-surface border border-slate-700 text-slate-300 hover:border-elmont-volt transition-all";
+            });
+            btn.className = "shop-filter-btn px-4 py-2.5 rounded-xl text-xs font-mono font-bold bg-elmont-volt text-elmont-base shadow-neon transition-all";
+            renderShopGrid();
+        }
+
+        function renderShopGrid() {
+            const grid = document.getElementById('shop-grid');
+            grid.innerHTML = '';
+
+            for (const [id, item] of Object.entries(shopData)) {
+                if (currentShopFilter !== 'vse' && item.category !== currentShopFilter) continue;
+
+                const badge = categoryLabels[item.category] || item.category.toUpperCase();
+
+                grid.innerHTML += `
+                    <div class="bg-elmont-surface border border-slate-800 hover:border-elmont-volt rounded-2xl overflow-hidden flex flex-col justify-between transition-all group">
+                        <div class="h-48 bg-slate-900 relative overflow-hidden flex items-center justify-center p-4">
+                            <img src="${item.image}" alt="${item.title}" class="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500" onerror="this.src='images/elmont/elmont_logo.png'; this.className='w-full h-full object-contain p-6';">
+                            <span class="absolute top-3 left-3 font-mono text-[10px] font-bold px-2.5 py-1 rounded-lg bg-elmont-base/90 text-elmont-volt border border-slate-700">
+                                ${badge}
+                            </span>
+                        </div>
+                        <div class="p-6 space-y-2">
+                            <h2 class="font-heading text-lg font-bold text-white group-hover:text-elmont-volt transition-colors">${item.title}</h2>
+                            <p class="text-sm text-slate-300 line-clamp-2">${item.desc}</p>
+                        </div>
+                        <div class="px-6 py-4 bg-elmont-base/50 border-t border-slate-800 flex items-center justify-between">
+                            <span class="font-mono text-elmont-volt font-bold text-base">${item.price}</span>
+                            <button onclick="addToCart('${id}')" class="bg-elmont-volt text-elmont-base font-heading font-bold px-4 py-2 rounded-xl text-xs shadow-neon hover:brightness-105 transition-all">
+                                <i class="fa-solid fa-plus mr-1"></i> Do košíku
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        function addToCart(id) {
+            cart.push(shopData[id]);
+            document.getElementById('cart-count').textContent = cart.length;
+            updateCartUI();
+            toggleCart();
+        }
+
+        function updateCartUI() {
+            const container = document.getElementById('cart-items');
+            container.innerHTML = '';
+            if (cart.length === 0) {
+                container.innerHTML = '<p class="text-xs text-slate-400">Váš košík je zatím prázdný.</p>';
+                document.getElementById('cart-total').textContent = '0 Kč';
+                return;
+            }
+
+            let total = 0;
+            cart.forEach((item, index) => {
+                const numPrice = parseInt(item.price.replace(/\D/g, ''), 10) || 0;
+                total += numPrice;
+
+                container.innerHTML += `
+                    <div class="bg-elmont-base border border-slate-800 p-3 rounded-xl flex justify-between items-center text-xs">
+                        <div class="pr-2">
+                            <p class="font-bold text-white">${item.title}</p>
+                            <p class="text-elmont-volt font-mono mt-0.5">${item.price}</p>
+                        </div>
+                        <button onclick="removeFromCart(${index})" class="text-red-400 hover:text-red-300 p-2" title="Odebrat"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                `;
+            });
+            document.getElementById('cart-total').textContent = total.toLocaleString('cs-CZ') + ' Kč';
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            document.getElementById('cart-count').textContent = cart.length;
+            updateCartUI();
+        }
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            const box = document.getElementById('cart-box');
+            if (dr
