@@ -1,33 +1,33 @@
 {
-    "cyky_3x15": {
+    "cykyj_3x15": {
         "title": "Kabel CYKY-J 3x1,5 (100 m)",
         "category": "kabely",
         "price": "2 200 Kč",
         "desc": "Klasický instalační měděný kabel pro světelné okruhy v omítce i v zemi.",
         "image": "images/shop/kabely/cyky-j3x1,5mm2.png"
     },
-    "cyky_3x15": {
+    "cykyo_3x15": {
         "title": "Kabel CYKY-O 3x1,5 (100 m)",
         "category": "kabely",
         "price": "2 500 Kč",
         "desc": "Klasický instalační měděný kabel pro vypínače na světelné okruhy.",
         "image": "images/shop/kabely/cyky-o3x1,5mm2.png"
     },
-    "cyky_5x15": {
+    "cykyj_5x15": {
         "title": "Kabel CYKY-J 5x1,5 (100 m)",
         "category": "kabely",
         "price": "2 800 Kč",
         "desc": "Klasický instalační měděný kabel pro světelné okruhy v omítce i v zemi.",
         "image": "images/shop/kabely/cyky-j5x1,5mm2.png"
     },
-    "cyky_3x25": {
+    "cykyj_3x25": {
         "title": "Kabel CYKY-J 3x2,5 (100 m)",
         "category": "kabely",
         "price": "3 500 Kč",
         "desc": "Silový měděný kabel pro zásuvkové okruhy 16A, balení 100 metrů.",
         "image": "images/shop/kabely/cyky-j3x2,5mm2.png"
     },
-    "cyky_5x25": {
+    "cykyj_5x25": {
         "title": "Kabel CYKY-J 5x2,5 (100 m)",
         "category": "kabely",
         "price": "4 000 Kč",
