@@ -1,0 +1,44 @@
+{
+    "cyky_3x15": {
+        "title": "Kabel CYKY-J 3x1,5 (100 m)",
+        "category": "kabely",
+        "price": "1 690 Kč",
+        "desc": "Klasický instalační měděný kabel pro světelné okruhy v omítce i v zemi.",
+        "image": "images/shop/cyky_3x15.jpg"
+    },
+    "cyky_3x25": {
+        "title": "Kabel CYKY-J 3x2,5 (100 m)",
+        "category": "kabely",
+        "price": "2 590 Kč",
+        "desc": "Silový měděný kabel pro zásuvkové okruhy 16A, balení 100 metrů.",
+        "image": "images/shop/cyky_3x25.jpg"
+    },
+    "loxone_miniserver": {
+        "title": "Loxone Miniserver Go",
+        "category": "smart",
+        "price": "12 500 Kč",
+        "desc": "Řídicí jednotka chytré domácnosti pro ovládání světel, žaluzií a topení.",
+        "image": "images/shop/loxone.jpg"
+    },
+    "loxone_touch": {
+        "title": "Tlačítko Loxone Touch Air (bílá)",
+        "category": "smart",
+        "price": "2 450 Kč",
+        "desc": "Bezdrátové pětibodové dotykové tlačítko se senzorem teploty a vlhkosti.",
+        "image": "images/shop/loxone_touch.jpg"
+    },
+    "prepetovka": {
+        "title": "Přepěťová ochrana T1+T2+T3 (3P+N)",
+        "category": "rozvadece",
+        "price": "3 490 Kč",
+        "desc": "Kombinovaný svodič bleskových proudů a přepětí pro hlavní domovní rozvaděč.",
+        "image": "images/shop/prepetovka.jpg"
+    },
+    "wallbox_ev": {
+        "title": "Nabíjecí stanice Wallbox 22 kW",
+        "category": "nabijecky",
+        "price": "18 900 Kč",
+        "desc": "Chytrý domovní wallbox s dynamickým řízením výkonu podle spotřeby domu.",
+        "image": "images/shop/wallbox.jpg"
+    }
+}
