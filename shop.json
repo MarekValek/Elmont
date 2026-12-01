@@ -6,6 +6,13 @@
         "desc": "Klasický instalační měděný kabel pro světelné okruhy v omítce i v zemi.",
         "image": "images/shop/kabely/cyky-j3x1,5mm2.png"
     },
+    "cyky_3x15": {
+        "title": "Kabel CYKY-O 3x1,5 (100 m)",
+        "category": "kabely",
+        "price": "2 500 Kč",
+        "desc": "Klasický instalační měděný kabel pro vypínače na světelné okruhy.",
+        "image": "images/shop/kabely/cyky-o3x1,5mm2.png"
+    },
     "cyky_5x15": {
         "title": "Kabel CYKY-J 5x1,5 (100 m)",
         "category": "kabely",
