@@ -1,5 +1,5 @@
 {
-    "elm_10001": {
+    "Škoda Octavia": {
         "category": "osobni",
         "spz": "ELM 10001",
         "title": "Osobní vůz – servisní a obchodní provoz",
@@ -7,7 +7,7 @@
         "image": "images/vozidla/elm_10001.jpg",
         "status": "V provozu"
     },
-    "elm_10002": {
+    "Dodge RAM 1500": {
         "category": "osobni",
         "spz": "ELM 10002",
         "title": "Osobní vůz – technický dozor a revize",
@@ -15,7 +15,7 @@
         "image": "images/vozidla/elm_10002.jpg",
         "status": "V provozu"
     },
-    "elm_20001": {
+    "Ford Transit Custom": {
         "category": "dodavky",
         "spz": "ELM 20001",
         "title": "Montážní dodávka – kompletní elektroinstalace",
@@ -23,7 +23,7 @@
         "image": "images/vozidla/elm_20001.jpg",
         "status": "V provozu"
     },
-    "elm_30001": {
+    "Scania 770S": {
         "category": "kamion",
         "spz": "ELM 30001",
         "title": "Nákladní vůz / kamion – zásobování a haly",
