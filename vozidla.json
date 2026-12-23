@@ -1,0 +1,34 @@
+{
+    "elm_10001": {
+        "category": "osobni",
+        "spz": "ELM 10001",
+        "title": "Osobní vůz – servisní a obchodní provoz",
+        "desc": "Rychlé výjezdy na zaměření, konzultace a drobné elektro zásahy v Brně a okolí.",
+        "image": "images/vozidla/elm_10001.jpg",
+        "status": "V provozu"
+    },
+    "elm_10002": {
+        "category": "osobni",
+        "spz": "ELM 10002",
+        "title": "Osobní vůz – technický dozor a revize",
+        "desc": "Doprovodné vozidlo pro revizní techniky, projektanty a předávání staveb.",
+        "image": "images/vozidla/elm_10002.jpg",
+        "status": "V provozu"
+    },
+    "elm_20001": {
+        "category": "dodavky",
+        "spz": "ELM 20001",
+        "title": "Montážní dodávka – kompletní elektroinstalace",
+        "desc": "Pojízdná dílna se zásobou kabelů, rozvaděčového materiálu a nářadí pro denní montáže.",
+        "image": "images/vozidla/elm_20001.jpg",
+        "status": "V provozu"
+    },
+    "elm_30001": {
+        "category": "kamion",
+        "spz": "ELM 30001",
+        "title": "Nákladní vůz / kamion – zásobování a haly",
+        "desc": "Přeprava těžkého materiálu, kabelových bubnů, rozvaděčů a vybavení pro průmyslové stavby.",
+        "image": "images/vozidla/elm_30001.jpg",
+        "status": "V provozu"
+    }
+}
